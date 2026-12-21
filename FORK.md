@@ -34,6 +34,7 @@ suisarbre's 26.3 pull request starts. The 26.4 pull request starts there too and
 | Tag | Date | What changed |
 |---|---|---|
 | `v1.68.0-int.1` | 2026-12-20 | First tag of `integration`: replaces `pc26_3-combined`, which both Mindcraft branches pinned (`3473413`) |
+| `v1.68.0-int.2` | 2026-12-21 | Minecraft 26.4: #1561 (which holds #1560), and our two fixes to it, `fix/264-login-without-account` and `fix/264-reference-test-timeout`. The default version is now 26.4; 26.3 and older connect as before |
 
 ## Working Here
 
